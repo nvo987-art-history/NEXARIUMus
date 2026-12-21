@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -6,12 +5,11 @@
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <meta name="theme-color" content="#18070d">
 
 <meta name="description" content="NEXARIUM – Open Decentralized Web Infrastructure. NVO987 Layer, Institution Layer, Civilisation Layer and Startup Layer.">
 
-<title>NEXARIUM – Open Decentralized Web Infrastructure</title>
+<title>NEXARIUM – Open Decentralized Web Infrastructure | Nicholas Van-Orton</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,23 +18,18 @@
 
 <style>
 
-/* =================================
-   GLOBAL DESIGN
-================================= */
+/* =====================================
+   GLOBAL
+===================================== */
 
 :root {
-
     --background: #18070d;
     --background-dark: #0c0508;
     --burgundy: #420d20;
     --burgundy-light: #68172f;
-
     --gold: #c9a96e;
     --gold-light: #f4dfb0;
     --gold-bright: #fff0c8;
-
-    --text: #e9d4ac;
-
 }
 
 * {
@@ -50,8 +43,8 @@ html {
 }
 
 body {
-
     min-height: 100vh;
+    width: 100%;
 
     background:
         radial-gradient(
@@ -69,29 +62,23 @@ body {
 
     display: flex;
     flex-direction: column;
-
 }
 
 /* BACKGROUND GRID */
 
 body::before {
-
     content: "";
-
     position: fixed;
     inset: 0;
 
     pointer-events: none;
-
     opacity: .14;
 
     background-image:
-
         linear-gradient(
             rgba(218,184,119,.12) 1px,
             transparent 1px
         ),
-
         linear-gradient(
             90deg,
             rgba(218,184,119,.12) 1px,
@@ -100,17 +87,12 @@ body::before {
 
     background-size: 85px 85px;
 
-    mask-image:
-        radial-gradient(ellipse, black, transparent 90%);
-
     z-index: 0;
-
 }
 
 /* AMBIENT LIGHT */
 
 body::after {
-
     content: "";
 
     position: fixed;
@@ -132,29 +114,26 @@ body::after {
     pointer-events: none;
 
     z-index: 0;
-
 }
 
-/* =================================
+/* =====================================
    HEADER
-================================= */
+===================================== */
 
 header {
-
     position: relative;
-
     z-index: 5;
+
+    width: 100%;
 
     text-align: center;
 
     padding: 65px 20px 35px;
 
     animation: fadeDown 1.5s ease both;
-
 }
 
 .brand {
-
     font-family: 'Cinzel', serif;
 
     font-size: clamp(32px, 5vw, 65px);
@@ -164,7 +143,6 @@ header {
     letter-spacing: .15em;
 
     background:
-
         linear-gradient(
             110deg,
             #a47d45,
@@ -182,11 +160,9 @@ header {
     color: transparent;
 
     animation: goldFlow 9s linear infinite;
-
 }
 
 .brand-subtitle {
-
     margin-top: 20px;
 
     font-family: 'Cinzel', serif;
@@ -201,19 +177,25 @@ header {
 
     text-shadow: 0 0 18px rgba(201,169,110,.25);
 
+    line-height: 1.7;
 }
 
-/* =================================
-   NAVIGATION
-================================= */
+/* =====================================
+   NAVIGATION - STABLE VERSION
+===================================== */
 
 .navigation {
 
+    /* NEM STICKY, NEM FIXED */
     position: relative;
 
-    z-index: 5;
+    z-index: 100;
 
-    display: flex;
+    display: flex !important;
+
+    visibility: visible !important;
+
+    opacity: 1 !important;
 
     flex-direction: column;
 
@@ -221,21 +203,43 @@ header {
 
     justify-content: center;
 
-    gap: 25px;
+    width: 100%;
 
-    padding: 35px 20px 55px;
+    height: auto;
+
+    min-height: 150px;
+
+    padding: 30px 20px 45px;
+
+    gap: 27px;
+
+    background: transparent;
+
+    border-bottom: 1px solid rgba(201,169,110,.2);
+
+    transform: none !important;
+
+    animation: none !important;
 
 }
 
 .nav-row {
 
-    display: flex;
+    display: flex !important;
+
+    visibility: visible !important;
+
+    opacity: 1 !important;
+
+    flex-direction: row;
 
     justify-content: center;
 
     align-items: center;
 
     flex-wrap: wrap;
+
+    width: 100%;
 
     gap: 25px 65px;
 
@@ -245,6 +249,12 @@ header {
 
     position: relative;
 
+    display: inline-block !important;
+
+    visibility: visible !important;
+
+    opacity: 1 !important;
+
     font-family: 'Cinzel', serif;
 
     font-size: clamp(15px, 1.7vw, 21px);
@@ -253,13 +263,15 @@ header {
 
     letter-spacing: .08em;
 
-    color: #f4dfb0;
+    color: #f4dfb0 !important;
 
     text-decoration: none;
 
-    transition: all .4s ease;
-
     text-align: center;
+
+    line-height: 1.7;
+
+    transition: color .4s ease, text-shadow .4s ease;
 
 }
 
@@ -269,7 +281,7 @@ header {
 
     position: absolute;
 
-    bottom: -10px;
+    bottom: -7px;
 
     left: 50%;
 
@@ -287,10 +299,9 @@ header {
 
 .nav-row a:hover {
 
-    color: #fff8e9;
+    color: #fff8e9 !important;
 
-    text-shadow:
-        0 0 15px rgba(244,223,176,.5);
+    text-shadow: 0 0 15px rgba(244,223,176,.5);
 
 }
 
@@ -300,9 +311,9 @@ header {
 
 }
 
-/* =================================
-   MAIN CONTENT
-================================= */
+/* =====================================
+   MAIN
+===================================== */
 
 main {
 
@@ -316,7 +327,7 @@ main {
 
     margin: 0 auto;
 
-    padding: 15px 35px 110px;
+    padding: 45px 35px 110px;
 
     display: flex;
 
@@ -326,9 +337,9 @@ main {
 
 }
 
-/* =================================
+/* =====================================
    BANNER BASE
-================================= */
+===================================== */
 
 .layer-banner {
 
@@ -349,7 +360,6 @@ main {
     overflow: hidden;
 
     background:
-
         radial-gradient(
             ellipse at center,
             #65172e 0%,
@@ -360,13 +370,10 @@ main {
     border: 1px solid rgba(220,185,120,.55);
 
     box-shadow:
-
         0 0 65px rgba(100,10,40,.22),
-
         inset 0 0 100px rgba(0,0,0,.45);
 
     transition:
-
         border-color .6s ease,
         box-shadow .6s ease;
 
@@ -379,9 +386,7 @@ main {
     border-color: rgba(255,224,166,.9);
 
     box-shadow:
-
         0 0 85px rgba(160,30,65,.32),
-
         inset 0 0 100px rgba(0,0,0,.3);
 
 }
@@ -467,7 +472,7 @@ main {
 
 }
 
-/* BANNER LIGHT */
+/* LIGHT */
 
 .banner-light {
 
@@ -512,6 +517,8 @@ main {
 
     margin-bottom: 30px;
 
+    line-height: 1.8;
+
 }
 
 .banner-content h2 {
@@ -529,7 +536,6 @@ main {
     color: #f0d7a4;
 
     text-shadow:
-
         0 0 30px rgba(230,184,110,.25);
 
 }
@@ -543,7 +549,6 @@ main {
     margin: 32px auto 0;
 
     background:
-
         linear-gradient(
             90deg,
             transparent,
@@ -553,16 +558,13 @@ main {
 
 }
 
-/* =================================
-   INDIVIDUAL BANNER STYLES
-================================= */
-
-/* LAYER 01 */
+/* =====================================
+   INDIVIDUAL BANNERS
+===================================== */
 
 .banner-one {
 
     background:
-
         radial-gradient(
             ellipse at center,
             #68182e,
@@ -572,12 +574,9 @@ main {
 
 }
 
-/* LAYER 02 */
-
 .banner-two {
 
     background:
-
         radial-gradient(
             ellipse at 30% 50%,
             #6a1830,
@@ -596,12 +595,9 @@ main {
 
 }
 
-/* LAYER 03 */
-
 .banner-three {
 
     background:
-
         radial-gradient(
             ellipse at 70% 40%,
             #731a35,
@@ -620,12 +616,9 @@ main {
 
 }
 
-/* LAYER 04 */
-
 .banner-four {
 
     background:
-
         radial-gradient(
             ellipse at center,
             #571329,
@@ -644,9 +637,9 @@ main {
 
 }
 
-/* =================================
+/* =====================================
    FOOTER
-================================= */
+===================================== */
 
 footer {
 
@@ -663,7 +656,6 @@ footer {
     text-align: center;
 
     background:
-
         linear-gradient(
             180deg,
             rgba(25,7,13,.85),
@@ -671,8 +663,6 @@ footer {
         );
 
 }
-
-/* FOOTER LINKS */
 
 .footer-links {
 
@@ -704,6 +694,8 @@ footer {
 
     text-decoration: none;
 
+    overflow-wrap: anywhere;
+
     transition: .4s ease;
 
 }
@@ -713,12 +705,9 @@ footer {
     color: #fff5d9;
 
     text-shadow:
-
         0 0 15px rgba(244,223,176,.65);
 
 }
-
-/* COPYRIGHT */
 
 .copyright {
 
@@ -742,26 +731,20 @@ footer {
 
 }
 
-/* =================================
+/* =====================================
    ANIMATIONS
-================================= */
+===================================== */
 
 @keyframes fadeDown {
 
     from {
-
         opacity: 0;
-
         transform: translateY(-30px);
-
     }
 
     to {
-
         opacity: 1;
-
         transform: translateY(0);
-
     }
 
 }
@@ -769,19 +752,13 @@ footer {
 @keyframes bannerAppear {
 
     from {
-
         opacity: 0;
-
         transform: translateY(35px);
-
     }
 
     to {
-
         opacity: 1;
-
         transform: translateY(0);
-
     }
 
 }
@@ -825,19 +802,13 @@ footer {
 @keyframes circlePulse {
 
     0%, 100% {
-
         transform: scale(1);
-
         opacity: .45;
-
     }
 
     50% {
-
         transform: scale(1.2);
-
         opacity: 1;
-
     }
 
 }
@@ -845,127 +816,146 @@ footer {
 @keyframes lightMove {
 
     from {
-
         transform: translate(-100px,-50px);
-
     }
 
     to {
-
         transform: translate(100px,50px);
-
     }
 
 }
 
-/* =================================
-   TABLET RESPONSIVE
-================================= */
+/* =====================================
+   TABLET
+===================================== */
 
 @media (max-width: 900px) {
 
     header {
-
         padding-top: 50px;
-
     }
 
     .navigation {
-
-        gap: 30px;
-
-        padding-bottom: 45px;
-
+        gap: 25px;
+        padding: 25px 15px 40px;
     }
 
     .nav-row {
-
-        gap: 25px 40px;
-
+        gap: 22px 35px;
     }
 
     main {
-
         padding-left: 22px;
         padding-right: 22px;
-
         gap: 35px;
-
     }
 
     .layer-banner {
-
         min-height: 300px;
-
     }
 
     .banner-content h2 {
-
         font-size: clamp(30px, 5.5vw, 48px);
-
     }
 
 }
 
-/* =================================
-   MOBILE RESPONSIVE
-================================= */
+/* =====================================
+   MOBILE
+===================================== */
 
 @media (max-width: 600px) {
 
     header {
-
         padding: 40px 12px 25px;
-
     }
 
     .brand {
-
         font-size: clamp(27px, 8vw, 39px);
-
         letter-spacing: .07em;
-
     }
 
     .brand-subtitle {
-
         font-size: 12px;
-
         letter-spacing: .12em;
-
         line-height: 1.8;
-
     }
+
+    /* ALWAYS VISIBLE MOBILE MENU */
 
     .navigation {
 
-        padding: 28px 15px 40px;
+        position: relative !important;
 
-        gap: 27px;
+        display: flex !important;
+
+        visibility: visible !important;
+
+        opacity: 1 !important;
+
+        flex-direction: column !important;
+
+        width: 100%;
+
+        height: auto;
+
+        min-height: 0;
+
+        padding: 30px 15px 40px;
+
+        gap: 28px;
+
+        transform: none !important;
+
+        animation: none !important;
+
+        background: transparent;
 
     }
 
     .nav-row {
 
-        flex-direction: column;
+        display: flex !important;
 
-        gap: 22px;
+        visibility: visible !important;
+
+        opacity: 1 !important;
+
+        flex-direction: column !important;
+
+        align-items: center;
+
+        justify-content: center;
 
         width: 100%;
+
+        gap: 18px;
 
     }
 
     .nav-row a {
 
+        display: block !important;
+
+        visibility: visible !important;
+
+        opacity: 1 !important;
+
         font-size: 17px;
 
         letter-spacing: .04em;
+
+        color: #f4dfb0 !important;
+
+        text-align: center;
+
+        padding: 3px 5px;
 
     }
 
     main {
 
-        padding: 10px 13px 65px;
+        padding: 30px 13px 65px;
 
         gap: 25px;
 
@@ -987,17 +977,21 @@ footer {
 
         font-size: 10px;
 
-        letter-spacing: .3em;
+        letter-spacing: .2em;
+
+        margin-bottom: 25px;
 
     }
 
     .banner-content h2 {
 
-        font-size: clamp(27px, 7vw, 39px);
+        font-size: clamp(25px, 7vw, 39px);
 
-        letter-spacing: .03em;
+        letter-spacing: .02em;
 
         line-height: 1.5;
+
+        overflow-wrap: anywhere;
 
     }
 
@@ -1019,6 +1013,12 @@ footer {
 
         width: 135px;
         height: 135px;
+
+    }
+
+    footer {
+
+        padding: 38px 15px;
 
     }
 
@@ -1046,9 +1046,9 @@ footer {
 
 }
 
-/* =================================
+/* =====================================
    ACCESSIBILITY
-================================= */
+===================================== */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -1072,9 +1072,9 @@ footer {
 
 <body>
 
-<!-- =================================
+<!-- =====================================
      HEADER
-================================= -->
+===================================== -->
 
 <header>
 
@@ -1089,9 +1089,9 @@ footer {
 </header>
 
 
-<!-- =================================
+<!-- =====================================
      NAVIGATION
-================================= -->
+===================================== -->
 
 <nav class="navigation" aria-label="Main navigation">
 
@@ -1109,7 +1109,6 @@ footer {
 
     </div>
 
-
     <!-- SECOND ROW -->
 
     <div class="nav-row">
@@ -1123,7 +1122,6 @@ footer {
         </a>
 
     </div>
-
 
     <!-- THIRD ROW -->
 
@@ -1142,12 +1140,11 @@ footer {
 </nav>
 
 
-<!-- =================================
+<!-- =====================================
      MAIN BODY
-================================= -->
+===================================== -->
 
 <main>
-
 
     <!-- BANNER 01 -->
 
@@ -1252,13 +1249,12 @@ footer {
 
     </section>
 
-
 </main>
 
 
-<!-- =================================
+<!-- =====================================
      PREMIUM FOOTER
-================================= -->
+===================================== -->
 
 <footer>
 
@@ -1269,7 +1265,7 @@ footer {
         </a>
 
         <a
-            href="https://identity.nvo987.us"
+            href="https://nvo987.us"
             target="_blank"
             rel="noopener noreferrer"
         >
@@ -1277,7 +1273,6 @@ footer {
         </a>
 
     </div>
-
 
     <div class="copyright">
 
@@ -1294,5 +1289,4 @@ footer {
 </footer>
 
 </body>
-
 </html>
